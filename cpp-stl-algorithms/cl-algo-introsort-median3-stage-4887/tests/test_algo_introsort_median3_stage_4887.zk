@@ -1,0 +1,10 @@
+// cl-algo-introsort-median3-stage-4887: Test Suite
+import "../asm_4887.zk"
+
+fn test_run():
+    res := median3_calc_4887(10, 50, 30)
+    if res != 30 + 7: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-introsort-median3-stage-4887!")
